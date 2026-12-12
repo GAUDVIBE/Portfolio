@@ -502,7 +502,7 @@ class GAUDVIBEButtons {
             prog.className = 'programmation';
             const title = document.createElement('div');
             title.className = 'programmation-title';
-            title.textContent = 'Mes concerts';
+            title.textContent = 'Mes gigs';
             prog.appendChild(title);
             const list = document.createElement('div');
             list.className = 'programmation-list';
